@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Дорог каждый - ветеринарная клиника в Люберцах</title>
+<meta name="description" content="Терапевт, хирург, дерматолог, кардиолог и другие специалисты в Люберцах. Без лишних анализов. Ежедневно 10:00-21:00.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%275%27 fill=%27%237ee0c3%27/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root { --c-canvas: #131511; --c-surface: #1d201b; --c-ink: #f1f3ec; --c-ink-soft: #a8af9f; --c-accent: #7ee0c3; --c-accent-ink: #0c241c; --c-accent-deep: #7ee0c3; --f-display: "Dela Gothic One", "Arial Black", system-ui, sans-serif; --f-text: "Manrope", "Segoe UI", system-ui, sans-serif; --h1k: 0.8; }
+</style>
+<style>
+/* Стиль «Продающий»: лендинг под заявки. Главная деталь – калькулятор или онлайн-запись на первом экране
+   и живое «сообщение-превью», которое уходит владельцу в мессенджер. Цвета и шрифты – из палитры ниши. */
+*, *::before, *::after { box-sizing: border-box; }
+:root {
+  --hair: color-mix(in srgb, var(--c-ink) 14%, transparent);
+  --tint: color-mix(in srgb, var(--c-accent) 12%, var(--c-surface));
+  --wrap: 1200px; --gut: clamp(16px, 4vw, 48px);
+  --r: 14px;
+  --shadow: 0 18px 50px -18px color-mix(in srgb, #000 55%, transparent);
+}
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
+body { margin: 0; background: var(--c-canvas); color: var(--c-ink); font: 400 17px/1.55 var(--f-text); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 700; line-height: 1.06; margin: 0; letter-spacing: -.015em; text-wrap: balance; }
+p { margin: 0; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 3px; border-radius: 4px; }
+
+.s-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 1.4em; border-radius: 999px;
+  background: var(--c-accent); color: var(--c-accent-ink); font: 700 .95rem/1.1 var(--f-text); text-decoration: none; border: 1px solid var(--c-accent);
+  text-align: center; transition: filter .2s ease, transform .2s ease; cursor: pointer; }
+.s-btn:hover { filter: brightness(1.07); }
+.s-btn:active { transform: translateY(1px); }
+.s-btn--sm { min-height: 40px; padding: 0 1.1em; font-size: .85rem; }
+.s-btn--ghost { background: transparent; color: var(--c-ink); border-color: var(--hair); font-weight: 600; }
+.s-btn--wide { flex: 1; }
+
+/* шапка */
+.s-bar { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 10px var(--gut); background: color-mix(in srgb, var(--c-canvas) 88%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.s-bar.is-scrolled { box-shadow: 0 1px 0 var(--hair); }
+.s-bar__brand { font: 700 1rem/1 var(--f-display); text-decoration: none; display: inline-flex; align-items: center; gap: .6em; min-height: 44px; white-space: nowrap; min-width: 0; }
+.s-bar__brand i { width: .75em; height: .75em; border-radius: 50%; background: var(--c-accent); }
+.s-bar__right { display: flex; align-items: center; gap: 16px; }
+.s-bar__tel { text-decoration: none; font-weight: 700; font-size: .95rem; font-variant-numeric: tabular-nums; }
+
+main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
+
+/* первый экран: текст слева, виджет справа, фото ниши – приглушённым фоном */
+.s-hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: clamp(28px, 5vw, 64px); align-items: start;
+  padding: clamp(32px, 6vw, 72px) 0 clamp(40px, 6vw, 72px); isolation: isolate; }
+.s-hero__bg { position: absolute; z-index: -1; margin: 0; top: 0; left: calc(50% - 50vw); width: 100vw; height: min(78%, 620px); overflow: hidden; }
+.s-hero__bg img { width: 100%; height: 100%; object-fit: cover; opacity: .3; filter: saturate(.85); }
+.s-hero__bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--c-canvas) 40%, transparent), var(--c-canvas) 96%); }
+/* фото бизнеса крупно в левой колонке: владелец узнаёт своё место с первого экрана */
+.s-hero__photo { margin: 30px 0 0; }
+.s-hero__photo img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--r); border: 1px solid var(--hair); }
+.s-hero__photo figcaption { margin-top: 8px; font-size: .84rem; color: var(--c-ink-soft); }
+.s-eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c-accent-deep, var(--c-accent)); margin-bottom: 16px; }
+.s-hero h1 { font-size: calc(clamp(2.1rem, 4.4vw, 3.7rem) * var(--h1k, 1)); overflow-wrap: break-word; hyphens: auto; }
+.s-lead { margin-top: 18px; font-size: 1.12rem; color: var(--c-ink-soft); max-width: 32em; }
+.s-ticks { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 12px; }
+.s-ticks li { position: relative; padding-left: 34px; font-weight: 600; line-height: 1.35; }
+.s-ticks li::before { content: ""; position: absolute; left: 0; top: .1em; width: 22px; height: 22px; border-radius: 50%; background: var(--c-accent);
+  -webkit-mask: radial-gradient(circle, #000 0 100%); }
+.s-ticks li::after { content: ""; position: absolute; left: 7px; top: calc(.1em + 5px); width: 6px; height: 10px; border: solid var(--c-accent-ink); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.s-rating { margin-top: 26px; font-size: .92rem; color: var(--c-ink-soft); }
+.s-rating b { color: var(--c-ink); font-size: 1.1rem; }
+
+/* виджет */
+.s-hero__widget { position: sticky; top: 76px; }
+.s-widget { background: var(--c-surface); border-radius: var(--r); padding: 24px; box-shadow: var(--shadow); display: grid; gap: 18px; border: 1px solid var(--hair); }
+.s-widget__title { font-size: 1.3rem; }
+.s-widget legend, .s-range label { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c-ink-soft); margin-bottom: 8px; padding: 0; }
+.s-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.s-chips--col { flex-direction: column; flex-wrap: nowrap; }
+.s-chip { position: relative; display: inline-flex; align-items: center; gap: 10px; min-height: 42px; padding: 8px 14px; border-radius: 10px; border: 1px solid var(--hair);
+  cursor: pointer; font-size: .92rem; font-weight: 600; transition: border-color .15s ease, background-color .15s ease; }
+.s-chip--row { justify-content: space-between; }
+.s-chip--row b { font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.s-chip--row b small { font-weight: 500; color: var(--c-ink-soft); }
+.s-chip__p { font-weight: 500; font-size: .8rem; color: var(--c-ink-soft); white-space: nowrap; }
+.s-chip input { position: absolute; opacity: 0; pointer-events: none; }
+.s-chip:has(input:checked) { border-color: var(--c-accent); background: var(--tint); }
+.s-chip:has(input:focus-visible) { outline: 2px solid var(--c-accent); outline-offset: 2px; }
+.s-chip[aria-disabled="true"] { opacity: .4; cursor: default; }
+.s-check { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: .92rem; cursor: pointer; }
+.s-check input { width: 20px; height: 20px; accent-color: var(--c-accent); }
+.s-check b { margin-left: auto; font-variant-numeric: tabular-nums; }
+.s-range { display: grid; gap: 6px; }
+.s-range label { display: flex; justify-content: space-between; margin: 0; }
+.s-range label b { color: var(--c-ink); font-size: 1rem; font-weight: 700; letter-spacing: 0; text-transform: none; font-variant-numeric: tabular-nums; }
+.s-range input { width: 100%; accent-color: var(--c-accent); height: 28px; }
+.s-total { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-top: 14px; border-top: 1px solid var(--hair); }
+.s-total span { color: var(--c-ink-soft); font-weight: 600; }
+.s-total b { font: 700 1.9rem/1 var(--f-display); font-variant-numeric: tabular-nums; color: var(--c-accent); }
+
+/* сообщение-превью: пузырь чата */
+.s-bubble { position: relative; background: var(--tint); border-radius: 16px 16px 4px 16px; padding: 12px 14px; margin-left: 18px; }
+.s-bubble__label { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c-ink-soft); margin-bottom: 4px; }
+.s-bubble p { font-size: .93rem; line-height: 1.45; }
+.s-send { display: flex; gap: 8px; }
+.s-send__note { font-size: .82rem; color: var(--c-accent-deep, var(--c-accent)); }
+.s-demo { font-size: .78rem; color: var(--c-ink-soft); }
+
+/* секции */
+.s-section { padding: clamp(56px, 8vw, 96px) 0 0; }
+.s-section__head { display: grid; gap: 10px; margin-bottom: 28px; max-width: 46em; }
+.s-section__head h2 { font-size: clamp(1.7rem, 3.2vw, 2.5rem); }
+.s-section__head p { color: var(--c-ink-soft); }
+.s-note { margin-top: 16px; font-size: .88rem; color: var(--c-ink-soft); max-width: 52em; }
+
+.s-incl { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.s-incl > div { background: var(--c-surface); border-radius: var(--r); padding: 26px; border: 1px solid var(--hair); }
+.s-incl > div:first-child { background: var(--tint); border-color: transparent; }
+.s-incl h3 { font-size: 1.1rem; margin-bottom: 14px; }
+.s-incl ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+
+.s-board { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px 56px; }
+.s-board__title { font: 700 .8rem var(--f-text); letter-spacing: .1em; text-transform: uppercase; color: var(--c-ink-soft); margin: 6px 0; }
+.s-board__list { list-style: none; margin: 0; padding: 0; }
+.s-board__row { display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--hair); }
+.s-board__name { font-weight: 600; }
+.s-board__name em { display: block; font-style: normal; font-size: .84rem; color: var(--c-ink-soft); font-weight: 400; }
+.s-board__dots { flex: 1; }
+.s-board__price { font: 700 1.1rem/1 var(--f-display); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.s-board__price small { font: 500 .78rem var(--f-text); color: var(--c-ink-soft); }
+
+.s-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 14px; }
+.s-steps__item { background: var(--c-surface); border-radius: var(--r); padding: 22px; border: 1px solid var(--hair); }
+.s-steps__n { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--c-accent); color: var(--c-accent-ink); font: 700 .85rem var(--f-text); }
+.s-steps h3 { font-size: 1.1rem; margin-top: 14px; overflow-wrap: anywhere; hyphens: auto; }
+.s-steps__item { min-width: 0; }
+.s-steps p { margin-top: 8px; color: var(--c-ink-soft); font-size: .95rem; }
+
+.s-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: clamp(56px, 8vw, 96px); }
+.s-photos figure { margin: 0; }
+.s-photos img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--r); }
+.s-photos figcaption { font-size: .82rem; color: var(--c-ink-soft); margin-top: 8px; }
+
+.s-promises { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.s-promises li { border-radius: var(--r); padding: 24px; background: var(--c-surface); border-top: 4px solid var(--c-accent); display: grid; gap: 8px; align-content: start; }
+.s-promises h3 { font-size: 1.08rem; }
+.s-promises p { color: var(--c-ink-soft); font-size: .95rem; }
+
+.s-reviews { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+.s-reviews li { background: var(--c-surface); border-radius: var(--r); padding: 24px; display: grid; gap: 14px; align-content: start; border: 1px solid var(--hair); }
+.s-reviews blockquote { margin: 0; font-size: 1.02rem; }
+.s-reviews__who { font-size: .85rem; color: var(--c-ink-soft); }
+.s-section__head--reviews { max-width: none; }
+.s-reviews__rating { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; color: var(--c-ink-soft); font-size: .95rem; }
+.s-reviews__num { font-weight: 700; font-size: 1.4rem; color: var(--c-ink); }
+.s-reviews__stars { --r: 5; display: inline-block; width: 5em; height: 1em; font-size: .95rem; line-height: 1; letter-spacing: .05em; white-space: nowrap; color: color-mix(in srgb, var(--c-ink) 18%, transparent); position: relative; }
+.s-reviews__stars::before { content: "★★★★★"; }
+.s-reviews__stars::after { content: "★★★★★"; position: absolute; inset: 0; width: calc(var(--r) / 5 * 100%); overflow: hidden; color: var(--c-accent); }
+.s-reviews__all { color: var(--c-ink); text-underline-offset: 3px; }
+.s-reviews__all:hover { color: var(--c-accent-deep, var(--c-accent)); }
+
+.s-faq { display: grid; gap: 10px; max-width: 860px; }
+.s-faq details { background: var(--c-surface); border-radius: 12px; border: 1px solid var(--hair); }
+.s-faq summary { cursor: pointer; list-style: none; padding: 18px 52px 18px 20px; font-weight: 700; position: relative; }
+.s-faq summary::-webkit-details-marker { display: none; }
+.s-faq summary::after { content: "+"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font: 700 1.4rem/1 var(--f-display); color: var(--c-accent); }
+.s-faq details[open] summary::after { content: "–"; }
+.s-faq details p { padding: 0 20px 18px; color: var(--c-ink-soft); }
+
+.s-contacts { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; background: var(--tint); border-radius: var(--r); padding: clamp(22px, 4vw, 40px); align-items: center; }
+.s-contacts dl { margin: 0; display: grid; gap: 14px; }
+.s-contacts dl div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; }
+.s-contacts dt { color: var(--c-ink-soft); font-size: .9rem; }
+.s-contacts dd { margin: 0; font-weight: 600; }
+.s-contacts dd a { text-decoration: none; }
+.s-contacts__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.s-foot { max-width: var(--wrap); margin: clamp(56px, 8vw, 96px) auto 0; padding: 22px var(--gut) 40px; border-top: 1px solid var(--hair);
+  display: flex; justify-content: space-between; gap: 16px; font-size: .85rem; color: var(--c-ink-soft); flex-wrap: wrap; }
+.s-dock { display: none; }
+.s-slot { border-bottom: 1px dashed currentColor; opacity: .75; white-space: nowrap; }
+
+
+@media (max-width: 960px) {
+  .s-hero { grid-template-columns: 1fr; }
+  .s-hero__widget { position: static; }
+  .s-hero__bg { height: 420px; }
+  .s-hero__photo { display: none; }
+  .s-incl, .s-contacts { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  body { font-size: 16px; padding-bottom: 76px; }
+  .s-bar__tel { display: none; }
+  .s-bar { gap: 10px; }
+  .s-bar__brand { font-size: .92rem; overflow: hidden; text-overflow: ellipsis; }
+  .s-bar .s-btn--sm { white-space: nowrap; font-size: .78rem; padding: 0 .8em; flex-shrink: 0; }
+  .s-widget { padding: 18px; }
+  .s-steps { grid-template-columns: 1fr; }
+  .s-photos { grid-template-columns: 1fr 1fr; }
+  .s-photos figure:first-child { grid-column: 1 / -1; }
+  .s-photos figure:first-child img { aspect-ratio: 16 / 10; }
+  .s-contacts dl div { grid-template-columns: 1fr; gap: 2px; }
+  .s-send { flex-direction: column; }
+  .s-dock { display: flex; gap: 8px; position: fixed; z-index: 40; left: 0; right: 0; bottom: 0; padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: color-mix(in srgb, var(--c-canvas) 92%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 -1px 0 var(--hair); }
+  .s-dock .s-btn { flex: 1; min-height: 48px; font-size: .88rem; padding: 0 .9em; white-space: nowrap; }
+  .s-dock .s-btn:first-child { flex: 1.7; }
+}
+
+</style>
+<style>
+:root { --r: 10px; --shadow: 0 18px 50px -18px rgba(0,0,0,.75); }
+h1, h2, h3 { font-weight: 400; }
+.s-hero__bg img { opacity: .18; }
+.s-hero__bg::after { background: linear-gradient(180deg, color-mix(in srgb, var(--c-canvas) 55%, transparent), var(--c-canvas) 96%); }
+.s-eyebrow { color: var(--c-accent); }
+.s-chip, .s-faq details, .s-widget, .s-incl > div, .s-steps__item, .s-reviews li { background: var(--c-surface); }
+.s-reviews__stars { color: color-mix(in srgb, var(--c-ink) 30%, transparent); }
+.s-bar__brand i { border-radius: 3px; }
+</style>
+</head>
+<body id="top">
+<header class="s-bar" data-s-bar>
+  <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Дорог каждый</a>
+  <div class="s-bar__right">
+    <a class="s-bar__tel" href="tel:+79268023076">+7 (926) 802-30-76</a>
+    <a class="s-btn s-btn--sm" href="#widget">Записаться</a>
+  </div>
+</header>
+<main>
+  <section class="s-hero">
+    <div class="s-hero__text">
+      <p class="s-eyebrow">Дорог каждый · ветклиника · Люберцы, пос. ВУГИ</p>
+      <h1>Ветеринары всех специальностей в Люберцах - в одном месте</h1>
+      <p class="s-lead">Терапевт, хирург, дерматолог, кардиолог, офтальмолог, стоматолог и другие врачи. Без лишних анализов - и сами пишем, как питомец, между визитами.</p>
+      <ul class="s-ticks"><li>5,0 на Яндекс.Картах - 251 отзыв</li><li>Ежедневно 10:00-21:00, без выходных</li><li>Вызов на дом, зоотакси, гостиница для животных</li></ul>
+      <figure class="s-hero__photo"><img src="assets/hero.jpg" alt="Вывеска ветеринарной клиники «Дорог каждый» в посёлке ВУГИ" loading="lazy" decoding="async"></figure>
+    </div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-booking data-days="7" data-closed="" data-slots="11:00,12:00,13:00,14:00,15:00,16:00,17:00,18:00,19:00,20:00" data-message="Здравствуйте! Хочу записаться в клинику «Дорог каждый»: {услуга}, {день} в {время}. Питомец - напишу ниже." onsubmit="return false">
+      <h2 class="s-widget__title">Запись на приём</h2>
+      <fieldset><legend>Направление</legend>
+        <div class="s-chips s-chips--col">
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="0" data-name="Терапевт" checked><span>Терапевт</span></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="1" data-name="Хирург"><span>Хирург</span></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="2" data-name="Дерматолог / аллерголог"><span>Дерматолог / аллерголог</span></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="3" data-name="Кардиолог"><span>Кардиолог</span></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="4" data-name="Офтальмолог или стоматолог"><span>Офтальмолог / стоматолог</span></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="5" data-name="Вакцинация, чипирование"><span>Вакцинация, чипирование</span></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="6" data-name="Стерилизация / кастрация"><span>Стерилизация / кастрация</span></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="7" data-name="Груминг, стрижка"><span>Груминг, стрижка</span></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="8" data-name="Гостиница для животных"><span>Гостиница для животных</span></label>
+        </div>
+      </fieldset>
+      <fieldset><legend>День</legend><div class="s-chips" data-s-days></div></fieldset>
+      <fieldset><legend>Время</legend><div class="s-chips" data-s-times></div></fieldset>
+      <div class="s-bubble" aria-live="polite"><span class="s-bubble__label">Ваше сообщение</span><p data-s-bubble></p></div>
+      <div class="s-send">
+        <a class="s-btn s-btn--wide" data-s-msg="copy" href="#">Скопировать заявку</a>
+        <a class="s-btn s-btn--ghost" href="tel:+79268023076">Позвонить</a>
+      </div>
+      <p class="s-send__note" data-s-copied hidden>Текст скопирован - вставьте его в сообщение клинике в ВК.</p>
+      <p class="s-demo">Демо-сайт: слоты для примера, у клиники уточняйте по телефону.</p>
+    </form></div>
+    <figure class="s-hero__bg" aria-hidden="true"><img src="assets/hero.jpg" alt="" decoding="async" fetchpriority="high"></figure>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head"><h2>Как принимаем</h2></header>
+    <div class="s-incl">
+      <div><h3>На приёме</h3><ul><li>Осмотр без спешки и диагноз сразу, а не «приходите ещё раз»</li><li>Анализы - только те, что действительно нужны</li><li>Собственная лаборатория: кровь уходит в день визита</li><li>Уколы, капельницы и процедуры - по графику, с напоминанием</li></ul></div>
+      <div><h3>Кроме приёма</h3><ul><li>Вызов на дом и зоотакси</li><li>Гостиница для животных</li><li>Справки и сертификаты, фото животных</li><li>Ветаптека при клинике</li></ul></div>
+    </div>
+  </section>
+
+  <section class="s-section" id="prices">
+    <header class="s-section__head"><h2>Направления и цены</h2><p>Врачи всех специальностей. Точные цены зависят от питомца и назначений - назовём честно при записи.</p></header>
+    <div class="s-board"><div class="s-board__group">
+      <h3 class="s-board__title">Специалисты</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Терапевт<em>первичный приём и наблюдение</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price"><small>по телефону</small></span></li>
+        <li class="s-board__row"><span class="s-board__name">Хирург<em>операции, стерилизация, кастрация</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price"><small>по телефону</small></span></li>
+        <li class="s-board__row"><span class="s-board__name">Дерматолог / аллерголог</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price"><small>по телефону</small></span></li>
+        <li class="s-board__row"><span class="s-board__name">Кардиолог, офтальмолог, стоматолог</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price"><small>по телефону</small></span></li>
+      </ul>
+    </div><div class="s-board__group">
+      <h3 class="s-board__title">Услуги</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Вакцинация, чипирование<em>обработка от паразитов</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price"><small>по телефону</small></span></li>
+        <li class="s-board__row"><span class="s-board__name">Вызов на дом, зоотакси</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price"><small>по телефону</small></span></li>
+        <li class="s-board__row"><span class="s-board__name">Груминг: стрижка, уход</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price"><small>по телефону</small></span></li>
+        <li class="s-board__row"><span class="s-board__name">Гостиница для животных</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price"><small>по телефону</small></span></li>
+      </ul>
+    </div></div>
+    <p class="s-note">Также: акушер-гинеколог, анестезиолог, гомеопат, оксигенотерапия, выдача справок и сертификатов.</p>
+    <p class="s-demo">Демо-сайт: в вашем сайте будут ваши актуальные цены.</p>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head"><h2>Первый визит по шагам</h2></header>
+    <ol class="s-steps">
+      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Записываетесь</h3><p>Здесь на сайте или по телефону - как удобнее.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Осмотр и разговор</h3><p>Слушаем вас и смотрим питомца. Без спешки и без паники.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">03</span><h3>Только нужные анализы</h3><p>Не «пакет на всё», а один-два исследования под конкретный вопрос.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">04</span><h3>Лечение по плану</h3><p>Назначения, уколы, капельницы - и расписание, которое понятно.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">05</span><h3>Сами пишем между визитами</h3><p>Интересуемся, как питомец, и корректируем лечение.</p></li>
+    </ol>
+  </section>
+
+  <section class="s-photos" aria-label="Фото клиники">
+    <figure><img src="assets/photo-1.jpg" alt="Сервал - пациент клиники" loading="lazy" decoding="async"><figcaption>Принимаем и экзотику - сервал на плановом осмотре</figcaption></figure>
+    <figure><img src="assets/photo-2.jpg" alt="Диагностическое оборудование клиники" loading="lazy" decoding="async"><figcaption>Диагностика - оборудование в клинике</figcaption></figure>
+    <figure><img src="assets/photo-3.jpg" alt="Операционная клиники" loading="lazy" decoding="async"><figcaption>Операционная</figcaption></figure>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head"><h2>Что обещаем</h2></header>
+    <ul class="s-promises">
+      <li><h3>Без лишних анализов</h3><p>Назначаем только то, что реально нужно для диагноза.</p></li>
+      <li><h3>Сами звоним и пишем</h3><p>Между визитами интересуемся, как питомец. Это не формальность.</p></li>
+      <li><h3>Все специалисты под одной крышей</h3><p>Не нужно ездить по разным клиникам за узким врачом.</p></li>
+      <li><h3>Честные цены</h3><p>«Цены совершенно нормальные, лучше в Люберцах не найдёте» - так пишут в отзывах.</p></li>
+    </ul>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс.Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">5,0</span><span class="s-reviews__stars" style="--r: 5" aria-label="рейтинг 5,0 из 5"></span><span class="s-reviews__count">251 отзыв</span></p></header>
+    <ul class="s-reviews">
+      <li><blockquote>«Грамотно подбирают лечение без лишних анализов... На протяжении всего времени были на связи, первые писали и интересовались здоровьем домашнего комочка.»</blockquote><p class="s-reviews__who">Екатерина Твардовская · 11 декабря</p></li>
+      <li><blockquote>«Доктора мне звонили сами, извещая о том, что они на месте, словно два родителя... Цены совершенно нормальные, лучше в Люберцах не найдёте.»</blockquote><p class="s-reviews__who">Виталий Сопрано · 21 октября</p></li>
+      <li><blockquote>«Пришла в "Дорог каждый", потому что ближе всего к дому и рейтинг хороший - и абсолютно не прогадала! Очень рада попасть в руки этих прекрасных врачей.»</blockquote><p class="s-reviews__who">Мария · 21 июля</p></li>
+    </ul>
+    <p class="s-note">Отзывы - дословно с карточки на Яндекс.Картах.</p>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head"><h2>Частые вопросы</h2></header>
+    <div class="s-faq">
+      <details><summary>Принимаете ли экзотических животных?</summary><p>Да, работаем и с экзотикой - как с сервалом на фото выше. Лучше записаться заранее.</p></details>
+      <details><summary>Можно оставить питомца на время отъезда?</summary><p>Да, при клинике гостиница для животных.</p></details>
+      <details><summary>Выдаёте справки?</summary><p>Да, выдача справок и сертификатов - одна из услуг клиники.</p></details>
+      <details><summary>Выезжаете на дом?</summary><p>Да, есть вызов на дом и зоотакси.</p></details>
+    </div>
+  </section>
+
+  <section class="s-section s-final" id="contacts">
+    <header class="s-section__head"><h2>Запишитесь - и приходите</h2></header>
+    <div class="s-contacts">
+      <dl>
+        <div><dt>Адрес</dt><dd>Люберцы, посёлок ВУГИ, 2</dd></div>
+        <div><dt>Часы</dt><dd>Ежедневно 10:00-21:00</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+79268023076">+7 (926) 802-30-76</a></dd></div>
+        <div><dt>ВКонтакте</dt><dd><a href="https://vk.ru/everypets" rel="noopener">vk.ru/everypets</a></dd></div>
+      </dl>
+      <div class="s-contacts__actions">
+        <a class="s-btn" href="#widget">Записаться на приём</a>
+        <a class="s-btn s-btn--ghost" href="https://vk.ru/everypets" rel="noopener">ВКонтакте</a>
+        <a class="s-btn s-btn--ghost" href="tel:+79268023076">Позвонить</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="s-foot"><p>Дорог каждый · Люберцы</p><p>Ветеринарная клиника: все специалисты, диагностика, гостиница</p></footer>
+<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Записаться</a><a class="s-btn s-btn--ghost" href="tel:+79268023076">Позвонить</a></nav>
+<script>
+/* Демо «Продающий» (по образцу VS-45): шапка, мессенджеры, онлайн-запись. Без библиотек, без анимаций. */
+(() => {
+  const body = document.body;
+
+  // шапка: тень после прокрутки
+  const bar = document.querySelector("[data-s-bar]");
+  const onScroll = () => bar && bar.classList.toggle("is-scrolled", scrollY > 8);
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  // ---- сообщение в мессенджер
+  const brand = (document.querySelector(".s-bar__brand") || {}).textContent || "";
+  let message = "Здравствуйте! Пишу с сайта «" + brand.trim() + "».";
+  const bubble = document.querySelector("[data-s-bubble]");
+  const setMessage = (t) => { message = t; if (bubble) bubble.textContent = t; };
+  const digits = (s) => String(s).replace(/\D/g, "");
+  document.addEventListener("click", async (e) => {
+    const a = e.target.closest("[data-s-msg]"); if (!a) return;
+    e.preventDefault();
+    const kind = a.dataset.sMsg;
+    const showNote = () => {
+      const note = a.closest("form, .s-contacts")?.parentElement?.querySelector("[data-s-copied]") || document.querySelector("[data-s-copied]");
+      if (note) { note.hidden = false; setTimeout(() => (note.hidden = true), 4000); }
+    };
+    if (kind === "whatsapp") {
+      const n = body.dataset.wa || "";
+      window.open("https://wa.me/" + digits(n) + "?text=" + encodeURIComponent(message), "_blank", "noopener");
+      return;
+    }
+    try { await navigator.clipboard.writeText(message); } catch (_) {}
+    showNote();
+    if (kind === "telegram") {
+      const tg = body.dataset.tg || "";
+      const user = String(tg).replace(/^@|https?:\/\/t\.me\//g, "");
+      if (user) window.open("https://t.me/" + user, "_blank", "noopener");
+    }
+    // kind === "copy": только копируем, чат открывает посетитель сам
+  });
+
+  // неразрывные пробелы: сумма не рвётся переносом
+  const rub = (n) => Math.round(n).toLocaleString("ru-RU").replace(/[  ]/g, " ") + " ₽";
+
+  // ---- онлайн-запись
+  const booking = document.querySelector("[data-s-booking]");
+  if (booking) {
+    const daysBox = booking.querySelector("[data-s-days]"), timesBox = booking.querySelector("[data-s-times]");
+    const closed = (booking.dataset.closed || "").split(",").filter(Boolean).map(Number);
+    const slots = (booking.dataset.slots || "").split(",").filter(Boolean);
+    const wd = ["вс", "пн", "вт", "ср", "чт", "пт", "сб"], mon = ["янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"];
+    const today = new Date(); let made = 0;
+    for (let i = 0; made < +booking.dataset.days && i < 21; i++) {
+      const d = new Date(today); d.setDate(today.getDate() + i);
+      if (closed.includes(d.getDay())) continue;
+      const label = i === 0 ? "Сегодня" : i === 1 ? "Завтра" : wd[d.getDay()] + ", " + d.getDate() + " " + mon[d.getMonth()];
+      const full = (i < 2 ? label.toLowerCase() + ", " : "") + wd[d.getDay()] + " " + d.getDate() + " " + mon[d.getMonth()];
+      daysBox.insertAdjacentHTML("beforeend", `<label class="s-chip"><input type="radio" name="day" value="${made}" data-full="${full}"${made === 0 ? " checked" : ""}><span>${label}</span></label>`);
+      made++;
+    }
+    const drawTimes = () => {
+      const first = daysBox.querySelector("input:checked")?.value === "0";
+      const nowH = today.getHours() + today.getMinutes() / 60;
+      timesBox.innerHTML = "";
+      let firstFree = true;
+      slots.forEach((t) => {
+        const [h, m] = t.split(":").map(Number); const past = first && h + m / 60 <= nowH + 1;
+        timesBox.insertAdjacentHTML("beforeend", `<label class="s-chip"${past ? ' aria-disabled="true"' : ""}><input type="radio" name="time" value="${t}"${past ? " disabled" : firstFree ? " checked" : ""}><span>${t}</span></label>`);
+        if (!past) firstFree = false;
+      });
+      if (firstFree) timesBox.insertAdjacentHTML("beforeend", `<p class="s-demo">На сегодня окна закончились - выберите другой день.</p>`);
+    };
+    const update = () => {
+      const s = booking.querySelector("input[name=svc]:checked"), d = daysBox.querySelector("input:checked"), t = timesBox.querySelector("input:checked");
+      const price = s && s.dataset.price ? " (" + (s.dataset.from ? "от " : "") + rub(+s.dataset.price) + ")" : "";
+      setMessage(booking.dataset.message.replace("{услуга}", s ? s.dataset.name + price : "").replace("{день}", d ? d.dataset.full : "").replace("{время}", t ? t.value : "время уточню"));
+    };
+    daysBox.addEventListener("change", () => { drawTimes(); update(); });
+    booking.addEventListener("change", update);
+    drawTimes();
+    if (!timesBox.querySelector("input:not([disabled])")) { const next = daysBox.querySelectorAll("input")[1]; if (next) { next.checked = true; drawTimes(); } }
+    update();
+  }
+})();
+
+</script>
+</body>
+</html>
